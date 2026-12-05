@@ -12,8 +12,28 @@ Kit de consulta pessoal de **Vampire: The Masquerade V5** — resumos em PT-BR d
 | `wiki/02-criacao-de-personagem.md` | Passo a passo completo de criação (V5) |
 | `wiki/03-claos.md` | Os 7 clãs + Caitiff + sangue-fraco, com disciplinas e banes |
 | `wiki/04-glossario.md` | Termos do mundo e jargão de mesa |
-| `busca.py` | Busca por palavra-chave no texto extraído do livro |
+| `vtm.py` | **CLI interativa** — prompt `vtm>` com comandos |
+| `busca.py` | Busca por palavra-chave no texto extraído do livro (uso único) |
 | `extract.py` | Extrai o texto do PDF página a página (`data/pages.jsonl`) |
+
+## Como usar a CLI interativa
+
+```bash
+python vtm.py            # abre o prompt vtm>
+python vtm.py busca "hunger frenzy"   # ou direto, sem prompt
+```
+
+Comandos no prompt (digite `help` para ver a lista):
+
+| Comando | O que faz |
+|---|---|
+| `help` | lista os comandos |
+| `busca <termos...>` | busca no texto do livro (inglês funciona melhor) |
+| `ler <página>` | mostra a página do livro impresso (ex.: `ler 219`) |
+| `wiki` / `wiki <arquivo>` | lista ou abre os resumos da wiki |
+| `clao <nome>` | resumo rápido de clã (ex.: `clao ventrue`) |
+| `resumo` | cheat-sheet de mecânicas |
+| `sair` | encerra |
 
 ## Como usar a busca
 
