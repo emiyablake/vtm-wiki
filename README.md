@@ -4,6 +4,14 @@ Kit de consulta pessoal de **Vampire: The Masquerade V5** — resumos em PT-BR d
 
 > ⚠️ **Material protegido**: este repo contém apenas resumos originais e ferramentas. O PDF do livro básico e o texto extraído dele (`data/`) **não** são versionados — cada um precisa ter sua própria cópia do livro para usar a busca.
 
+## Instalação
+
+```bash
+pip install -r requirements.txt
+```
+
+Única dependência: `pypdf` (usada só pelo `extract.py` — a CLI `vtm.py` e o `busca.py` usam apenas biblioteca padrão do Python).
+
 ## Conteúdo
 
 | Arquivo | O que é |
